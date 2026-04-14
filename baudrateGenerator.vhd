@@ -15,7 +15,7 @@ begin
  process(clk)
  begin
   if rising_edge(clk) then
-   if(count = to_unsigned(326,9)) then
+if(count = to_unsigned(325,9)) then
     count <= (others => '0');
     tick_out <= '1';
    else

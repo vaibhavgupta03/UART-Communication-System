@@ -4,7 +4,7 @@ use IEEE.NUMERIC_STD.ALL;
 
 entity uart_top is
     Port (
-        clk     : in  STD_LOGIC;              -- 100 MHz clock
+-- 50 MHz clock (Spartan 3E)
         btn     : in  STD_LOGIC;              -- reset button
         sw      : in  STD_LOGIC_VECTOR(7 downto 0); -- input data
         tx      : out STD_LOGIC;              -- UART TX
